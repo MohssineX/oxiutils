@@ -2,6 +2,9 @@
 
 Simple Core utilities written in Rust
 
+> [!NOTE]
+> This project is incomplete, and some utilities and features are still missing.
+
 ## License
 
 This project is licensed under the **[BSD 3-Clause License](LICENSE)**
